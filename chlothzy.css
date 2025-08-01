@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    align-items: center;
+}
+header{
+    display: flex;
+    height: 80px;
+    justify-content: space-between;
+    background-color:#fff;
+    border-bottom: 1px solid #b6b1b1;
+   
+}
+
+.navlink{
+    min-width: 500px;
+    width: 50%;
+}
+.navlink a{
+    justify-content: space-between;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #282c3f;
+    font-size: 14px;
+    letter-spacing: .3px;
+    font-weight: 700;
+    padding: 0px 17px 28px;
+}
+.sup{
+    width: 22px;
+    height: 13px;
+    color: #ff3f6c;
+    font-size: 10px;
+}
+.inputbar{
+    height: 39.6px;
+    min-width: 400px;
+    width: 30%;
+    display: flex;
+    box-sizing: border-box;
+}
+
+.input{
+ flex-grow: 1;
+ background-color: #f5f5f6; 
+ padding: 8px 10px 10px;
+ font-size: 14px;  
+ line-height: 24px;
+ color: #696e79;
+ height: 20px;
+ float: left;
+ border: none;
+ box-sizing: content-box;
+ border-radius: 4px 0px 0px 4px;
+}
+
+
+
+.navlink a:hover{
+    border-bottom: 2px solid red;
+    margin-bottom: 3px;
+}
+.footercontainer{
+    margin: 24px 20%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #fafbfc;
+}
+.footerelem{
+    display: flex;
+    flex-direction: column;
+}
+.footerelem a{
+    text-decoration: none;
+    color: #696b79;
+    display: block;
+    font-size: 15px;
+    padding-bottom: 5px;
+    cursor: pointer;
+    line-height: normal;
+}
+.copyright{
+    display: flex;
+    justify-content: center;
+}
+.maincontainer{
+    margin: 20px 15%;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+}
+.containerelem{
+    width: 250px;
+    height: 457px;
+    margin: 10px 0px;
+}
+.imgcon{
+    width: 250px;
+    height: 333px;
+}
+.ratingcon{
+    color: #000000;
+    font-weight: 700;
+    font-size: 12px;
+}
+.companycon{
+    font-size: 16px;
+    color: #282c3f;
+    font-weight: 700;
+    line-height: 1;
+    margin-top: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.about{
+    font-size: 14px;
+    color: #535766;
+    font-weight: 400;
+    line-height: 1;
+    display: block;
+    margin-top: 5px;
+}
+.currentprice{
+    color: #282c3f;
+    font-size: 14px;
+    font-weight: 700;
+}
+.originalprice{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+.discount{
+    color: #ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+}
+.addbtn{
+    width: 100%;
+   background-color: lightgreen;
+   color: #000000;
+    font-weight: 700;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 10px;
+    margin-top: 10px;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
